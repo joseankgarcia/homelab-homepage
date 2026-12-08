@@ -1,0 +1,62 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/services/
+
+- Proxy:
+    - Pihole:
+        href: "{{HOMEPAGE_VAR_PIHOLE_HREF}}"
+        description: DNS Sinkhole
+    - Nginx Proxy Manager:
+        href: "{{HOMEPAGE_VAR_NGINX_HREF}}"
+        description: Proxy Manager for SSL Certs
+
+- Core:
+    - Portainer:
+        href: "{{HOMEPAGE_VAR_PORTAINERE_HREF}}"
+        description: Container Management with UI
+
+- Monitoring:
+    - Grafana:
+        href: "{{HOMEPAGE_VAR_GRAFANA_HREF}}"
+        description: Interactive Visualization Platform
+
+- Media:
+    - Qbittorrent:
+        icon: qbittorrent
+        href: "{{HOMEPAGE_VAR_QBIT_HREF}}"
+        description: Alternative to UTorrent Client
+        widget:
+          type: qbittorrent
+          url: "{{HOMEPAGE_VAR_PIHOLE_URL}}"
+          username: "{{HOMEPAGE_VAR_QBIT_USERNAME}}"
+          password: "{{HOMEPAGE_VAR_QBIT_PASSWORD}}"
+    - Nzbget:
+        href: "{{HOMEPAGE_VAR_NZBGET_HREF}}"
+        description: Usenet Client
+    - Prowlarr:
+        href: "{{HOMEPAGE_VAR_PROWLARR_HREF}}"
+        description: Indexer Manager/Proxy
+    - Radarr:
+        href: "{{HOMEPAGE_VAR_RADARR_HREF}}"
+        description: Movie Collection Manager for Usenet and Torrent
+    - Sonarr:
+        href: "{{HOMEPAGE_VAR_SONARR_HREF}}"
+        description: TV Show Collection Manager for Usenet and Torrent
+    
+
+- Jellyfin:
+    - Jellyfin:
+        href: "{{HOMEPAGE_VAR_JELLYFIN_HREF}}"
+        description: Self-Hosted Media Player
+    - Jellystat:
+        href: "{{HOMEPAGE_VAR_JELLYSTAT_HREF}}"
+        description: Stats for Jellyfin
+
+
+- Automation:
+    - N8N:
+        href: "{{HOMEPAGE_VAR_N8N_HREF}}"
+        description: AI Workflow Automation Platform
+    - NOD:
+        href: "{{HOMEPAGE_VAR_MOD_HREF}}"
+        description: AI Agent

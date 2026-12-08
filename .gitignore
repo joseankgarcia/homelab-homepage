@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and cache
+*.log
+logs/
+cache/
+
+# Credentials and certificates
+*.key
+*.pem
+*.crt
+secrets/
+
+# Backups
+backups/
+*.bak

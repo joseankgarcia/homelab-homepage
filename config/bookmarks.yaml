@@ -1,0 +1,78 @@
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/bookmarks
+
+- Developer:
+    - GitHub:
+        - icon: github
+          href: https://github.com
+          description: Code Hosting & Version Control
+    - MDN Web Docs:
+        - icon: firefox
+          href: https://developer.mozilla.org
+          description: Web Development Docs
+    - DevDocs:
+        - icon: code
+          href: https://devdocs.io
+          description: API Documentation Hub
+
+- Cybersecurity:
+    - MITRE ATT&CK:
+        - icon: shield
+          href: https://attack.mitre.org
+          description: Threat Techniques Reference
+    - Shodan:
+        - icon: globe
+          href: https://www.shodan.io
+          description: Internet Device Search Engine
+    - TryHackMe:
+        - icon: terminal
+          href: https://tryhackme.com
+          description: Cybersecurity Training Labs
+    - HackTheBox:
+        - icon: lock
+          href: https://hackthebox.com
+          description: Offensive Security Labs
+
+- Cloud:
+    - AWS Console:
+        - icon: aws
+          href: https://console.aws.amazon.com
+          description: Amazon Web Services Portal
+    - Azure Portal:
+        - icon: azure
+          href: https://portal.azure.com
+          description: Microsoft Azure Cloud Portal
+    - Cloudflare:
+        - icon: cloud
+          href: https://dash.cloudflare.com
+          description: DNS, CDN & Security Dashboard
+    - Docker Docs:
+        - icon: docker
+          href: https://docs.docker.com
+          description: Docker Reference Docs
+    - Kubernetes Docs:
+        - icon: kubernetes
+          href: https://kubernetes.io/docs
+          description: K8s Official Documentation
+
+- Design:
+    - Figma:
+        - icon: figma
+          href: https://figma.com
+          description: UI/UX Design Platform
+    - Coolors:
+        - icon: palette
+          href: https://coolors.co
+          description: Color Palette Generator
+    - Google Fonts:
+        - icon: font
+          href: https://fonts.google.com
+          description: Web Typography Library
+    - CSS Tricks:
+        - icon: css3
+          href: https://css-tricks.com
+          description: Front-End Development Tips
+    - Dribbble:
+        - icon: dribbble
+          href: https://dribbble.com
+          description: Design Inspiration & Showcase
